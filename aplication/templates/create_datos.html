@@ -1,0 +1,16 @@
+<h1>CREAR DATOS DE USUARIOS</h1>
+
+
+<h3>Completa los siguientes campos:</h3>
+
+<form method="POST">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button>
+        Submit
+    </button>
+</form>
+<button>
+    <a href="/">volver</a>
+</button>
+

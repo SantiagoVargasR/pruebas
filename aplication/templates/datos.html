@@ -1,0 +1,19 @@
+<h1>Datos Usuarios</h1>
+
+
+{% for dato in datos %}
+
+<article>
+    <p>-----------------------------------</p>
+
+    <p>nombre : {{ dato.nombre }} </p>
+    <p>mensaje : {{ dato.mensaje }} </p>
+    <p>email : {{ dato.email }} </p>
+
+</article>
+
+{% endfor %}
+
+<p>-----------------------------------</p>
+
+<button><a href="/">menu</a></button>
